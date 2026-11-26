@@ -1,9 +1,5 @@
 # ☕ Kopi Ruang — Specialty Coffee Company Profile
 
-[![Vercel Deployment](https://img.shields.io/badge/Deployed%20with-Vercel-black?style=for-the-badge&logo=vercel)](https://kopi-ruang-website-bay.vercel.app/)
-[![Live Demo](https://img.shields.io/badge/Demo-Live%20Website-success?style=for-the-badge&logo=google-chrome)](https://kopi-ruang-website-bay.vercel.app/)
-[![Tech Stack](https://img.shields.io/badge/Stack-HTML5%20%7C%20CSS3%20%7C%20Vanilla%20JS-blue?style=for-the-badge)](https://github.com/shiieer/kopi-ruang-website)
-
 A modern, responsive, and accessible company profile website for **Kopi Ruang**, an artisanal specialty coffee café and creative workspace. 
 
 Implemented based on the design & frontend challenge brief from **[Portolabs.id](https://portolabs.id)**.
@@ -13,7 +9,6 @@ Implemented based on the design & frontend challenge brief from **[Portolabs.id]
 ## 🌐 Live Preview
 
 - **Production URL:** [https://kopi-ruang-website-bay.vercel.app/](https://kopi-ruang-website-bay.vercel.app/)
-- **GitHub Repository:** [https://github.com/shiieer/kopi-ruang-website](https://github.com/shiieer/kopi-ruang-website)
 
 ---
 
@@ -100,5 +95,4 @@ The site is continuously deployed via **Vercel** connected to the `main` branch:
 
 ## 🤝 Attribution & Acknowledgements
 
-- **Brief & Concept:** Project brief inspired by [Portolabs](https://portolabs.id).
-- **Frontend Development:** [@shiieer](https://github.com/shiieer)
+- **Brief & Concept:** Project brief inspired by [Portolabs](https://portolabs.id/app/brief/website-kopi-ruang-company-profile).
